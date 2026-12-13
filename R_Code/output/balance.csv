@@ -1,0 +1,7 @@
+"variable","control_mean","difference","p_value"
+"female",0.495,0.012,0.616
+"age_months",53.485,-0.048,0.929
+"mother_educ",4.112,-0.159,0.193
+"asset_index",0.03,-0.038,0.582
+"haz",-1.403,-0.03,0.57
+"cog_score",58.42,-0.969,0.128
